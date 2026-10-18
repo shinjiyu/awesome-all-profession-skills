@@ -1,0 +1,5 @@
+# Persian Silent “No” Documentary Portrait
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=Persian+Silent+“No”+Documentary+Portrait
+
+Ultra-realistic documentary portrait of a young Iranian woman, 2026, natural window light, film grain, 50mm. Her expression is built entirely around the eyes and brows: one eyebrow lifted sharply, chin barely tilted up, eyelids half-lowered in a slow disbelieving blink — the classic Persian silent "no". Neutral background, muted earth tones. Below the photo, a clean white rectangular frame with rough sketchy hand-drawn borders and messy handwritten ink text: "نه" — pen strokes visible, slightly smudged.

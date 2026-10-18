@@ -1,0 +1,3 @@
+来源: f/prompts.chat
+链接: https://prompts.chat/?q=Architect+a+generative+system+that+builds+complex,+self-similar+fractal+structures+made+entirely+of+light+points+(particles).
+许可证: CC0-1.0

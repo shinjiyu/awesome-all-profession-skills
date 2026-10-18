@@ -1,0 +1,3 @@
+来源: alirezarezvani/claude-skills
+链接: https://github.com/alirezarezvani/claude-skills/tree/main/engineering/book-to-skill/skills/book-to-skill
+许可证: MIT

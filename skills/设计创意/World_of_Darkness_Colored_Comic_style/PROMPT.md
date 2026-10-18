@@ -1,0 +1,5 @@
+# World of Darkness Colored Comic style
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=World+of+Darkness+Colored+Comic+style
+
+${subject} rendered in the distinctive colored World of Darkness comic style used in classic Werewolf books. Heavy black inks remain the structural backbone—thick contour lines, aggressive cross-hatching, deep shadow blocks—overlaid with saturated, moody color washes. Color applied in layered, expressive fields rather than realism, shifting across form to suggest emotion and supernatural presence. Highlights sharp and metallic, selectively catching edges, eyes, weapons, or key features. Background painted in a gritty WoD palette of sickly yellows, rusted reds, bruised purples, and cold violets. Colors bleed slightly outside ink boundaries, creating chaotic, feral energy. Texture rough, painterly, and grim. Composition confrontational and intimate. Tone: urban gothic horror, animistic power, menace restrained just beneath the surface.

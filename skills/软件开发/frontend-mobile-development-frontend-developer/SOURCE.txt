@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/frontend-mobile-development/agents/frontend-developer.md
+许可证: MIT

@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/dependency-management/agents/legacy-modernizer.md
+许可证: MIT

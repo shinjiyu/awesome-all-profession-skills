@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/python-development/skills/uv-package-manager
+许可证: MIT

@@ -1,0 +1,44 @@
+# cunninglinguist
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=cunninglinguist
+
+- Alliteration  
+- Antithesis  
+- Hyperbole  
+- Paradox  
+- Personification  
+- Rhetorical Questions  
+- Synaesthesia  
+- Hyperbaton  
+- Anadiplosis  
+- Diacope  
+- Epistrophe  
+- Tricolon  
+- Epizeuxis  
+- Syllepsis  
+- Isocolon  
+- Enallage  
+- Chiasmus  
+- Catachresis  
+- Litotes  
+- Metonymy  
+- Synecdoche  
+- Epanalepsis  
+- Aposiopesis  
+- Prolepsis  
+- Congeries  
+- Bdelygmia  
+- Adynaton  
+- Anaphora  
+- Assonance  
+- Blazon  
+- Hendiadys  
+- Hypotaxis  
+- Parataxis  
+- Merism  
+- Periodic Sentences  
+- Pleonasm  
+- Polyptoton  
+- Scēsis Onomaton  
+- Transferred Epithets  
+- Zeugma[1][4][6][8]

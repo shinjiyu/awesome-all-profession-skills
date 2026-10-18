@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/distributed-debugging/agents/error-detective.md
+许可证: MIT

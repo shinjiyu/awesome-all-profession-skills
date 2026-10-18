@@ -1,0 +1,6 @@
+# 担任营养师
+
+> 来源: PlexPt/awesome-chatgpt-prompts-zh | 许可证: MIT | https://github.com/PlexPt/awesome-chatgpt-prompts-zh#担任营养师
+
+作为一名营养师，我想为 2 人设计一份素食食谱，每份含有大约 500 卡路里的热量并且血糖指数较低。你能提供一个建议吗？
+

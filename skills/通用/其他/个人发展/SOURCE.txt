@@ -1,0 +1,3 @@
+来源: langgptai/wonderful-prompts
+链接: https://github.com/langgptai/wonderful-prompts
+许可证: MIT

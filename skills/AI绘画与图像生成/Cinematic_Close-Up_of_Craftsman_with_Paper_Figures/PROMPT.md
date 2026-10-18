@@ -1,0 +1,5 @@
+# Cinematic Close-Up of Craftsman with Paper Figures
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=Cinematic+Close-Up+of+Craftsman+with+Paper+Figures
+
+A cinematic, warm-toned close-up photograph of a craftsman working at a wooden desk in the evening. In sharp focus on the table are two delicate paper figures made from newspaper: an origami raccoon sitting attentively and a small paper boy holding an umbrella. The man’s hand gently holds and positions the paper doll, while his face appears softly blurred in the background, showing deep concentration. A single desk lamp casts dramatic, golden light from above, creating long shadows and highlighting the fine paper textures. Shallow depth of field, soft bokeh background, realistic photography style, intimate and whimsical atmosphere, storytelling composition, high contrast lighting, handcrafted aesthetic.

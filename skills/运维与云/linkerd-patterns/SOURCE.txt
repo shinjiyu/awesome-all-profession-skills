@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/cloud-infrastructure/skills/linkerd-patterns
+许可证: MIT

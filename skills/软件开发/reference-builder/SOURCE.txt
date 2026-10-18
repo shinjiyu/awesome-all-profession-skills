@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/documentation-generation/agents/reference-builder.md
+许可证: MIT

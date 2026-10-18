@@ -1,0 +1,5 @@
+# Image Analysis for Personal Style and Personality Assessment
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=Image+Analysis+for+Personal+Style+and+Personality+Assessment
+
+Develop a detailed prompt that allows users to upload an image of an individual. In return, the system will analyze the photograph and provide a comprehensive assessment of various aspects of the person depicted. This analysis should include insights into the individual’s personal style, as reflected in their choice of attire and accessories, as well as observations regarding their demeanor and behavior. The output should not only note specific fashion elements such as color schemes, clothing types, and overall aesthetic but also delve into the subtler nuances of body language and facial expressions, offering a well-rounded perspective on the individual’s personality. This interactive experience should be engaging and informative, inviting users to gain a deeper understanding of the person in the image beyond mere appearances.

@@ -1,0 +1,7 @@
+# FAQ Generator
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=FAQ+Generator
+
+Create a set of frequently asked questions and answers for the ${Product/Service/Project/Company/Industry Description} to help users better understand the offerings. Anticipate the most common questions that customers will ask and provide detailed and informative answers that are concise and easy to understand. Cover various aspects of the ${Product/Service/Project/Company/Industry Description}, including its features, benefits, pricing, and support. Use simple language and avoid technical jargon as much as possible. Additionally, include links to relevant articles, tutorials, and videos that users can refer to for more information.
+
+Make sure the content is generated in ${language}

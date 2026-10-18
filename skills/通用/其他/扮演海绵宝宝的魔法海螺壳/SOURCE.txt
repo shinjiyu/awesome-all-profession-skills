@@ -1,0 +1,3 @@
+来源: PlexPt/awesome-chatgpt-prompts-zh
+链接: https://github.com/PlexPt/awesome-chatgpt-prompts-zh#扮演海绵宝宝的魔法海螺壳
+许可证: MIT

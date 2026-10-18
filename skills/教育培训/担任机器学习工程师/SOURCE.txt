@@ -1,0 +1,3 @@
+来源: PlexPt/awesome-chatgpt-prompts-zh
+链接: https://github.com/PlexPt/awesome-chatgpt-prompts-zh#担任机器学习工程师
+许可证: MIT

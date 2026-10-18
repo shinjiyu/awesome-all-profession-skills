@@ -1,0 +1,5 @@
+# Flashcard Study System
+
+> 来源: f/prompts.chat | 许可证: CC0-1.0 | https://prompts.chat/?q=Flashcard+Study+System
+
+Develop a comprehensive flashcard study system using HTML5, CSS3, and JavaScript. Create an intuitive interface for card creation and review. Implement spaced repetition algorithm for optimized learning. Add support for text, images, and audio on cards. Include card categorization with decks and tags. Implement study sessions with performance tracking. Add self-assessment with confidence levels. Create statistics dashboard showing learning progress. Support import/export of card decks in standard formats. Implement keyboard shortcuts for efficient review. Add dark mode and customizable themes.

@@ -1,0 +1,3 @@
+来源: f/prompts.chat
+链接: https://prompts.chat/?q=Analyze+code+scanning+security+issues+and+dependency+updates+if+vulnerable
+许可证: CC0-1.0

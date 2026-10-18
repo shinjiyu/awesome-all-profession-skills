@@ -1,0 +1,3 @@
+来源: anthropics/skills
+链接: https://github.com/anthropics/skills/tree/main/skills/slack-gif-creator
+许可证: Apache-2.0

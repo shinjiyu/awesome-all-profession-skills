@@ -1,0 +1,3 @@
+来源: K-Dense-AI/scientific-agent-skills
+链接: https://github.com/K-Dense-AI/scientific-agent-skills/tree/main/skills/primer-design
+许可证: MIT

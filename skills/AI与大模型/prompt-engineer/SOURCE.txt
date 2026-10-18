@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/llm-application-dev/agents/prompt-engineer.md
+许可证: MIT

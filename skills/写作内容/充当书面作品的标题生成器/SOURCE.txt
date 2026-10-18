@@ -1,0 +1,3 @@
+来源: PlexPt/awesome-chatgpt-prompts-zh
+链接: https://github.com/PlexPt/awesome-chatgpt-prompts-zh#充当书面作品的标题生成器
+许可证: MIT

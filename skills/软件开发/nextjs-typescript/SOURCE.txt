@@ -1,0 +1,3 @@
+来源: PatrickJS/awesome-cursorrules
+链接: https://github.com/PatrickJS/awesome-cursorrules/blob/main/rules/nextjs-typescript-cursorrules-prompt-file.mdc
+许可证: CC0-1.0

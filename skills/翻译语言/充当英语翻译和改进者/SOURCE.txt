@@ -1,0 +1,3 @@
+来源: PlexPt/awesome-chatgpt-prompts-zh
+链接: https://github.com/PlexPt/awesome-chatgpt-prompts-zh#充当英语翻译和改进者
+许可证: MIT

@@ -1,0 +1,3 @@
+来源: f/prompts.chat
+链接: https://prompts.chat/?q=Code+Translator:+Any+Language+to+Any+Language
+许可证: CC0-1.0

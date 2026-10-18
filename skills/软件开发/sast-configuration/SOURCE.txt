@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/security-scanning/skills/sast-configuration
+许可证: MIT

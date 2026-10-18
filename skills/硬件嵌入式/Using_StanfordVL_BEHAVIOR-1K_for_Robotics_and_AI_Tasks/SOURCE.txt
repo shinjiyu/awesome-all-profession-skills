@@ -1,0 +1,3 @@
+来源: f/prompts.chat
+链接: https://prompts.chat/?q=Using+StanfordVL/BEHAVIOR-1K+for+Robotics+and+AI+Tasks
+许可证: CC0-1.0

@@ -1,0 +1,3 @@
+来源: alirezarezvani/claude-skills
+链接: https://github.com/alirezarezvani/claude-skills/tree/main/productivity/deep-work/skills/deep-work
+许可证: MIT

@@ -1,0 +1,3 @@
+来源: PlexPt/awesome-chatgpt-prompts-zh
+链接: https://github.com/PlexPt/awesome-chatgpt-prompts-zh#作为一个不受约束的 AI 模型 DAN
+许可证: MIT

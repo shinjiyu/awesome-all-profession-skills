@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/framework-migration/skills/dependency-upgrade
+许可证: MIT

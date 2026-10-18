@@ -1,0 +1,3 @@
+来源: f/prompts.chat
+链接: https://prompts.chat/?q=Go+Industrial+Autonomous+Business+Module+Coding+Spec+(shanjunmei/dig+Compile-Time+DI)
+许可证: CC0-1.0

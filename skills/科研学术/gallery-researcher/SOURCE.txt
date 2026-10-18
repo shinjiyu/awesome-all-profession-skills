@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/meigen-ai-design/agents/gallery-researcher.md
+许可证: MIT

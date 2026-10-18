@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/blob/main/plugins/c4-architecture/agents/c4-component.md
+许可证: MIT

@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/observability-monitoring/skills/grafana-dashboards
+许可证: MIT

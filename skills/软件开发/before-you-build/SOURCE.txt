@@ -1,0 +1,3 @@
+来源: wshobson/agents
+链接: https://github.com/wshobson/agents/tree/main/plugins/before-you-build/skills/before-you-build
+许可证: MIT
