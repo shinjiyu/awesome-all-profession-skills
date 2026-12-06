@@ -2,7 +2,7 @@
 
 > **闲鱼上花钱买的 AI skill，其实这里都能免费下载。**
 
-闲鱼上卖 ¥1–30 的"2000+ Skills 大合集""律师 AI SKILL 包""提示词合集"，很多就是把 GitHub 上的开源 skills / 提示词改名打包出售。这里按 **33 个职业** 整理好了：共索引 **5238 条**，其中 **4042 条全文直接收录**在 [skills/](skills/)（Claude Skills、Agent、Cursor Rules、提示词），其余许可证不允许转载的只留原链接。
+闲鱼上卖 ¥1–30 的"2000+ Skills 大合集""律师 AI SKILL 包""提示词合集"，很多就是把 GitHub 上的开源 skills / 提示词改名打包出售。这里按 **33 个职业** 整理好了：共索引 **5239 条**，其中 **4042 条全文直接收录**在 [skills/](skills/)（Claude Skills、Agent、Cursor Rules、提示词），其余许可证不允许转载的只留原链接。
 
 ## 直接下载
 
@@ -37,7 +37,7 @@
 | 医疗健康 | 54 | 50 | [浏览](skills/医疗健康) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
 | 销售 | 50 | 41 | [浏览](skills/销售) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
 | 游戏开发 | 38 | 36 | [浏览](skills/游戏开发) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
-| 电商零售 | 26 | 20 | [浏览](skills/电商零售) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
+| 电商零售 | 27 | 20 | [浏览](skills/电商零售) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
 | 硬件嵌入式 | 26 | 23 | [浏览](skills/硬件嵌入式) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
 | 法律 | 23 | 19 | [浏览](skills/法律) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |
 | 心理咨询 | 21 | 19 | [浏览](skills/心理咨询) · [下载 zip](https://github.com/shinjiyu/awesome-all-profession-skills/releases/latest) |

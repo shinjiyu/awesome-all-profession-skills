@@ -1,6 +1,6 @@
 # 全职业 Skills 目录（OnlyClaws Skills Hub）
 
-共 5238 条，生成于构建脚本 tools/build_index.py。
+共 5239 条，生成于构建脚本 tools/build_index.py。
 
 ## 按职业统计
 
@@ -31,7 +31,7 @@
 | 医疗健康 | 54 |
 | 销售 | 50 |
 | 游戏开发 | 38 |
-| 电商零售 | 26 |
+| 电商零售 | 27 |
 | 硬件嵌入式 | 26 |
 | 法律 | 23 |
 | 心理咨询 | 21 |
@@ -55,6 +55,7 @@
 | langgptai/wonderful-prompts | 64 |
 | ComposioHQ/awesome-claude-skills | 31 |
 | anthropics/skills | 19 |
+| shisan12323/giky-api-visual-planner | 1 |
 
 ## 软件开发
 
@@ -5304,6 +5305,7 @@
 | [Master App Store Localization & ASO Prompt (2025) – Full Metadata Generator](https://prompts.chat/?q=Master+App+Store+Localization+&+ASO+Prompt+(2025)+–+Full+Metadata+Generator) | 【电商零售】master app 店铺 localization & aso 提示词 (2025) – full metadata 生成器；关键词：资深、优化、战略、转化、店铺、生成（角色提示词） | f/prompts.chat | CC0-1.0 |
 | [Optimize E-commerce Listing for High CTR with Holiday Design](https://prompts.chat/?q=Optimize+E-commerce+Listing+for+High+CTR+with+Holiday+Design) | 【电商零售】optimize e commerce 商品详情 for high ctr with holiday 设计；关键词：电商、商品详情、优化、产品、战略、内容（角色提示词） | f/prompts.chat | CC0-1.0 |
 | [🧪 Sandbox Mode](https://prompts.chat/?q=🧪+Sandbox+Mode) | 【电商零售】🧪 sandbox mode；关键词：店铺（角色提示词） | f/prompts.chat | CC0-1.0 |
+| [giky-marketplace-seasonal](https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-marketplace-seasonal/SKILL.md) | 【电商零售】用已获授权的商品图规划节庆背景、保留商品轮廓并预估单图费用；生成需自备账号和预付余额 | shisan12323/giky-api-visual-planner | 未声明（仅链接，勿复制再分发） |
 | [event-store-design](https://github.com/wshobson/agents/tree/main/plugins/backend-development/skills/event-store-design) | 【电商零售】event 店铺设计；关键词：设计、店铺 | wshobson/agents | MIT |
 
 ## 硬件嵌入式
