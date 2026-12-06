@@ -230,6 +230,14 @@ for line in open(os.path.join(S, "VoltAgent_awesome-agent-skills", "README.md"),
     add(prof, name, zh_desc(prof, short, desc), desc, "VoltAgent/awesome-agent-skills(列表)", link,
         "见原仓库", "", "skill(link)")
 
+# ---------- 12) 仅链接收录：Giky API ----------
+add('电商零售', 'giky-marketplace-seasonal',
+    '【电商零售】用已获授权的商品图规划节庆背景、保留商品轮廓并预估单图费用；生成需自备账号和预付余额',
+    'Plan a seasonal marketplace background from an approved product photo, preserve the product silhouette, and check a per-image estimate. Paid generation requires prepaid credit.',
+    'shisan12323/giky-api-visual-planner',
+    'https://github.com/shisan12323/giky-api-visual-planner/blob/7e894edac96bd933d539e4aea6cf74e843b023b6/skills/giky-marketplace-seasonal/SKILL.md',
+    '未声明（仅链接，勿复制再分发）', kind="skill(link)")
+
 # 提示词库里的出图提示词统一归“AI绘画与图像生成”
 _IMG = dict(RULES)["AI绘画与图像生成"]
 _IMG2 = re.compile(r"image|photo|portrait|render|cinematic|lighting|composition|aspect ratio|lens|\{\s*\"(subject|scene|style)", re.I)
